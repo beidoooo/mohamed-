@@ -1,0 +1,32 @@
+.devo{
+    background-color: rgb(255, 222, 4);
+    width: 300px;
+    height: 300px;
+    margin: auto;
+}
+
+
+@media(min-width:0px ) and (max-width:400px){
+.devo{
+    background-color: rgb(21, 255, 0);
+    width: 90%;
+    margin: auto;
+}
+}
+
+@media (min-width: 401px) and (max-width: 700px) {
+  .devo {
+    width: 400px;
+    height: 200px;
+    background-color: brown;
+    margin: auto;
+  }
+}
+
+@media (min-width: 701px) {
+  .devo {
+    background-color: rgb(0, 8, 252);
+    width: 80%;
+    margin: auto;
+  }
+}
